@@ -1,0 +1,24 @@
+name: Feature request
+description: Propose a compiler feature or infrastructure improvement
+title: "feature: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should MCC support or improve?
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: Why does this belong in MCC?
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Tests or examples
+      description: Provide examples that should compile, fail or produce better code.

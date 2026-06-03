@@ -1,0 +1,40 @@
+name: Bug report
+description: Report incorrect MCC behavior
+title: "bug: "
+labels: [bug]
+body:
+  - type: textarea
+    id: source
+    attributes:
+      label: Minimal source
+      description: Paste the smallest C program that reproduces the issue.
+      render: c
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command line
+      placeholder: mcc -std=c11 file.c
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: version
+    attributes:
+      label: Version
+      description: Paste `mcc --version`.
+      render: text
+    validations:
+      required: true

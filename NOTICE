@@ -1,0 +1,11 @@
+MCC: Modern C Compiler
+Copyright 2026 Open76
+
+This product is distributed by Open76 under the Apache License, Version 2.0.
+Project repository: https://github.com/open76/mcc
+
+MCC began as a heavily modified and renamed compiler codebase. The current
+source tree, project organization, public documentation, build infrastructure,
+runtime layout and release packaging are maintained as the MCC project by
+Open76. Third-party license obligations for any retained source lineage are
+tracked in the repository history when applicable.

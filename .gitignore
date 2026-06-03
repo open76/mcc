@@ -1,0 +1,10 @@
+/build/
+/stage2/
+/dist/
+/mcc
+/tmp*
+*.o
+*.a
+*.so
+*.s
+*.exe
